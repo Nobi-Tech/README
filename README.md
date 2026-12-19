@@ -21,7 +21,7 @@ As imagens do painel foram feitas no **modo de demonstração**, em um emulador 
 ## Como funciona
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Carro<br>porta OBD-II] -->|CAN| B[Transceptor<br>3,3 V]
     B --> C[ESP32]
     C -->|Bluetooth| D[Aplicativo Android]
